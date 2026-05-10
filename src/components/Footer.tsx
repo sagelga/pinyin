@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import styles from './Footer.module.css';
 
 interface LinkItem {
     name: string;
@@ -40,21 +41,21 @@ const Footer: React.FC = () => {
     ];
 
     return (
-        <footer className="footer">
-            <div className="footer-container">
-                <div className="footer-top">
-                    <div className="footer-brand">
-                        <Link href="/" className="footer-logo-text">
+        <footer className={styles.footer}>
+            <div className={styles['footer-container']}>
+                <div className={styles['footer-top']}>
+                    <div className={styles['footer-brand']}>
+                        <Link href="/" className={styles['footer-logo-text']}>
                             Pinyin Converter
                         </Link>
-                        <p className="footer-tagline">
+                        <p className={styles['footer-tagline']}>
                             Convert Chinese characters to Pinyin instantly.
                         </p>
                     </div>
-                    <div className="footer-columns">
+                    <div className={styles['footer-columns']}>
                         {footerColumns.map((column, index) => (
-                            <div key={index} className="footer-col">
-                                <p className="footer-col-title">
+                            <div key={index} className={styles['footer-col']}>
+                                <p className={styles['footer-col-title']}>
                                     {column.title}
                                 </p>
                                 <ul>
@@ -80,8 +81,8 @@ const Footer: React.FC = () => {
                         ))}
                     </div>
                 </div>
-                <hr className="footer-divider" />
-                <div className="footer-bottom">
+                <hr className={styles['footer-divider']} />
+                <div className={styles['footer-bottom']}>
                     <span>© 2024–{new Date().getFullYear()} Kunanon Srisuntiroj</span>
                 </div>
             </div>

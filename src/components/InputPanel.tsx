@@ -22,7 +22,7 @@ export default function InputPanel({ value, onChange }: InputPanelProps) {
         value={value}
         onChange={handleChange}
         placeholder="Type Chinese text here..."
-        className="flex-1 resize-none rounded-lg border border-zinc-200 bg-zinc-50 p-4 font-mono dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 focus:border-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-400/20"
+        className="flex-1 min-h-[200px] resize-none rounded-lg border border-zinc-200 bg-zinc-50 p-4 font-mono dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 focus:border-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-400/20"
       />
     </div>
   );

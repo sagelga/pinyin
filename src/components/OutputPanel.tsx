@@ -28,7 +28,7 @@ export default function OutputPanel({ output }: OutputPanelProps) {
           {copied ? 'Copied!' : 'Copy'}
         </button>
       </div>
-      <div className="flex-1 rounded-lg border border-zinc-200 bg-zinc-50 p-4 font-mono dark:border-zinc-700 dark:bg-zinc-900">
+      <div className="flex-1 min-h-[200px] rounded-lg border border-zinc-200 bg-zinc-50 p-4 font-mono dark:border-zinc-700 dark:bg-zinc-900">
         {output ? (
           <p className="whitespace-pre-wrap text-zinc-900 dark:text-zinc-100">{output}</p>
         ) : (
