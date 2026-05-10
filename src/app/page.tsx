@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Footer from '@/components/Footer';
 import InputPanel from '@/components/InputPanel';
 import OutputPanel from '@/components/OutputPanel';
 import ToneToggle from '@/components/ToneToggle';
@@ -27,6 +28,7 @@ export default function Home() {
           <OutputPanel output={output} />
         </div>
       </main>
+      <Footer />
     </div>
   );
 }
